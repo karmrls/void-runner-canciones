@@ -1,6 +1,6 @@
 # Canciones del modo rítmico de VOID RUNNER
 
-Las 76 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
+Las 92 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
 
 **Cambios:** todas se convirtieron a MP3 de 192 kbps y se les igualó el volumen. Los autores no patrocinan ni avalan el juego.
 
@@ -84,3 +84,19 @@ Songs downloaded by the rhythm mode of VOID RUNNER. Each one belongs to its auth
 | Its_Not_Over_Yet.mp3 | It's Not Over Yet | TeknoAXE | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://teknoaxe.com/Link_Code_3.php?q=2387) |
 | Show_Time.mp3 | Show Time | EFE MÜSICK | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1529189) |
 | Time.mp3 | TIME | EFE MÜSICK | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1528720) |
+| Hydra.mp3 | Hydra | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/725417) |
+| The_Lost_Vikings.mp3 | The Lost Vikings (2015) | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/893212) |
+| Dubstepah.mp3 | Dubstepah | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/798764) |
+| T_Rex.mp3 | T-Rex | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/852539) |
+| Dragon_Fight.mp3 | Dragon Fight (2015) | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/895496) |
+| Power_Glove.mp3 | Power Glove | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/895234) |
+| Flower_Bazooka.mp3 | Flower Bazooka | F-777 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/782477) |
+| Sparkler.mp3 | Sparkler (Full version) | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1079334) |
+| The_Hallucination.mp3 | The Hallucination | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/568369) |
+| Cosmic_Dreamer.mp3 | Cosmic Dreamer | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/591740) |
+| SpeedBreaker.mp3 | SpeedBreaker | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/614361) |
+| Overdrive.mp3 | Overdrive | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/473578) |
+| HalloweenStep.mp3 | HalloweenStep | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/507877) |
+| Stigmata.mp3 | Stigmata | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/474194) |
+| Swang.mp3 | Swang | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/475155) |
+| Get_Started.mp3 | Get Started | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/504811) |
