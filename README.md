@@ -1,6 +1,6 @@
 # Canciones del modo rítmico de VOID RUNNER
 
-Las 74 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
+Las 76 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
 
 **Cambios:** todas se convirtieron a MP3 de 192 kbps y se les igualó el volumen. Los autores no patrocinan ni avalan el juego.
 
@@ -82,3 +82,5 @@ Songs downloaded by the rhythm mode of VOID RUNNER. Each one belongs to its auth
 | Dead_Space.mp3 | Rager - Dead Space (Dubstep) | TheMightyRager | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://opengameart.org/content/rager-dead-space-dubstep) |
 | Fight_Theme.mp3 | Fight Theme (Dubstep) | Fato_Shadow_Music | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://opengameart.org/content/fight-theme-dubstep) |
 | Its_Not_Over_Yet.mp3 | It's Not Over Yet | TeknoAXE | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://teknoaxe.com/Link_Code_3.php?q=2387) |
+| Show_Time.mp3 | Show Time | EFE MÜSICK | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1529189) |
+| Time.mp3 | TIME | EFE MÜSICK | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1528720) |
