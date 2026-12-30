@@ -1,6 +1,6 @@
 # Canciones del modo rítmico de VOID RUNNER
 
-Las 92 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
+Las 118 canciones que el juego descarga si el jugador quiere. Ninguna es del juego: cada una es de su autor y se comparte con la licencia que él eligió (Creative Commons Atribución, CC BY). Los archivos están en la sección Releases.
 
 **Cambios:** todas se convirtieron a MP3 de 192 kbps y se les igualó el volumen. Los autores no patrocinan ni avalan el juego.
 
@@ -100,3 +100,29 @@ Songs downloaded by the rhythm mode of VOID RUNNER. Each one belongs to its auth
 | Stigmata.mp3 | Stigmata | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/474194) |
 | Swang.mp3 | Swang | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/475155) |
 | Get_Started.mp3 | Get Started | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/504811) |
+| Insomnia.mp3 | Insomnia | Panda Eyes | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/772434) |
+| Entropy.mp3 | Entropy | Tennon | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1505647) |
+| Re_Entropy.mp3 | Re-Entropy | Tennon | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1591244) |
+| Type_III.mp3 | Type III [Dubstep] | Tennon | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1321884) |
+| Neon.mp3 | Neon (feat. Elirah) | Tennon | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1509063) |
+| Just_Watch_Me.mp3 | Just Watch Me (feat. Quehe) | Tennon | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1470290) |
+| Dogfight.mp3 | Dogfight (Redux) | SentryTurbo | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1473643) |
+| War_Begin.mp3 | war begin | SentryTurbo | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1443112) |
+| Broken_Leg.mp3 | broken leg | SentryTurbo | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1391433) |
+| Tender_Honeycomb.mp3 | tender honeycomb | SentryTurbo | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1382857) |
+| Reach_the_Moon.mp3 | Reach the Moon | SentryTurbo | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1418126) |
+| Bipolarity.mp3 | Bipolarity | Starcat ft. MYLK | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1373146) |
+| Yandoru.mp3 | Yandoru | Starcat ft. BDX & Sherlock Dub | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1384252) |
+| Novaline.mp3 | Novaline | Starcat ft. Sherlock Dub | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1381864) |
+| X_Mission.mp3 | X Mission | Kizumy ft. Starcat | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1377394) |
+| Game_Over.mp3 | Game Over | Kizumy ft. Starcat | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1376929) |
+| Refuzzled.mp3 | Refuzzled | MrKoolTrix | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://www.newgrounds.com/audio/listen/1506725) |
+| Flare_Frenzy.mp3 | Flare Frenzy! | MrKoolTrix | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://www.newgrounds.com/audio/listen/1575705) |
+| Scrunkly.mp3 | Scrunkly | MrKoolTrix | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [página](https://www.newgrounds.com/audio/listen/1336992) |
+| Tales.mp3 | Tales | Starcat ft. BDX | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/1374738) |
+| No_Escape.mp3 | No Escape | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/603518) |
+| Cosmic_Dreamer_2.mp3 | Cosmic Dreamer 2 | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/625400) |
+| Virus.mp3 | VIRUS! | Djjaner | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/997692) |
+| An_Hero.mp3 | An Hero (Goin' In) | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/520410) |
+| The_Tempest.mp3 | The Tempest | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/500941) |
+| Waves.mp3 | Waves | Aaron Musslewhite | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [página](https://www.newgrounds.com/audio/listen/654386) |
